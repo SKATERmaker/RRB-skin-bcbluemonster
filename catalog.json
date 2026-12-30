@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29",
+  "skins": [
+    {
+      "id": "bcbluemonster",
+      "name": "bcbluemonster",
+      "author": "SKATERmaker",
+      "description": "bcbluemonster convertido para .rrbskins.",
+      "category": "Personagem",
+      "sizeMB": 0.59,
+      "version": "1.0",
+      "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-skin-bcbluemonster/main/assets/bcbluemonster.jpg",
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-skin-bcbluemonster/main/skins/bcbluemonster.rrbskins",
+      "mobileWeight": "leve",
+      "meshes": 0,
+      "textures": 0
+    }
+  ]
+}
